@@ -27,6 +27,23 @@ game.setUpdate(dt => {
 ```
 
 ## Keyboard
+The keyboard has a Button state for each of the keys of a Keyboard. I won't list them all here. 
+
+Each key is given a name which is used to access that keys Button state. You can find a list of all the available **names** [here](https://github.com/erikwatson/Bramble/blob/master/src/input/keys.ts). 
+
+```js
+let keyboard
+
+game.setUpdate(dt => {
+  keyboard = game.getKeyboardState()
+  
+  if (keyboard.A.pressed) { ... }
+  if (keyboard.A.released) { ... }
+
+  if (keyboard.A.justPressed) { ... }
+  if (keyboard.A.justReleased) { ... }
+})
+```
 
 ## Gamepad
 
