@@ -6,6 +6,10 @@ Instead of handling events, you have access function that returns the current st
 
 Additionally though, specific input devices will have unique properties - a Mouse will have a position for example. 
 
+```js
+const { game } = require('@erikwatson/bramble')
+```
+
 ## Mouse
 * position - { x, y }
 * left - Button
