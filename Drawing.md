@@ -36,7 +36,8 @@ Lines take an options object. These options are all set to various defaults, but
 // default line options 
 {
   width: 1,
-  colour: '#FFFFFF'
+  colour: '#FFFFFF',
+  opacity: 1
 }
 ```
 
