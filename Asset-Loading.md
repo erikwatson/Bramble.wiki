@@ -34,7 +34,31 @@ assets
 
 ## Load an Image
 
-TODO
+### Single File 
+```js
+assets
+  .loadImage('./path/to/img.png')
+  .then(img => console.log(img))
+  .catch(err => console.error(err))
+```
+
+### Multiple Files 
+```js
+const filePaths = [
+  './path/to/a.png', 
+  './path/to/b.png', 
+  './path/to/c.png'
+]
+
+assets
+  .loadAllImages(filePaths)
+  .then(files => {
+    files.forEach(img => {
+      console.log(img)
+    })
+  })
+  .catch(err => console.error(err))
+```
 
 ## Load Music
 
