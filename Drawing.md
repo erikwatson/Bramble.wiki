@@ -1,10 +1,87 @@
+When you set up a new Bramble game, during setup, you will specify a Render Function. 
+
+This function takes as it's only parameter a Graphics object that you will use to perform drawing operations. 
+
+```js
+game.setRender(gfx => {
+  // draw here with gfx
+})
+```
+
+## Clear
+
+### Clear the whole screen 
+
+```js
+gfx.clear() // to black by default  
+gfx.clear('red') // to red 
+gfx.clear('#339966') // to a hex colour 
+```
+
+### Clear a section of the screen 
+
+```js
+const rect = { x: 10, y: 10, width: 100, height: 100 }
+
+gfx.clearRect(rect) // to black 
+gfx.clearRect(rect, 'red') // to red 
+gfx.clearRect(rect, '#339966') // to a hex colour 
+```
+
 ## Lines
 
-TODO
+Lines take an options object. These options are all set to various defaults, but you can override them selectively by passing in a new options object.
+
+```js
+// default line options 
+{
+  width: 1,
+  colour: '#FFFFFF'
+}
+```
+
+```js
+const from = { x: 0, y: 0 }
+const to = { x: 250, y: 250 }
+
+gfx.line(from, to) // default thin black line 
+gfx.line(from, to, { width: 4 }) // thicker black line 
+gfx.line(from, to, { colour: 'red' }) // thin red line 
+gfx.line(from, to, { width: 4, colour: '#339966' }) // thick line, coloured to a hex value 
+```
 
 ## Circles
 
-TODO
+Circles take an options object. These options are all set to various defaults, but you can override them selectively by passing in a new options object. 
+
+```js
+// default circle options 
+{
+  fill: {
+    colour: '#000000',
+    opacity: 1
+  },
+  line: {
+    colour: '#ffffff',
+    opacity: 1,
+    width: 1
+  }
+}
+```
+
+```js
+const position = { x: 250, 250 }
+const radius = 50
+
+gfx.circle(position, radius) // default circle 
+gfx.circle(position, radius, {
+  fill: { colour: 'red' }
+})
+gfx.circle(position, radius, {
+  line: { width: 10 },
+  fill: { opacity: 0.5 }
+})
+```
 
 ## Squares
 
