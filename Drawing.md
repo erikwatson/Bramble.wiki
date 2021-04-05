@@ -18,6 +18,8 @@ game.setRender(gfx => {
 * [Squares](#squares)
 * [Rectangles](#rectangles)
 * [Images](#images)
+  * [Whole Image](#display-a-whole-image)
+  * [Part of Image](#display-just-a-part-of-an-image)
 * [Sprites](#sprites)
 * [Terrain](#terrain)
 
@@ -169,7 +171,31 @@ gfx.rect(rectangle, {
 
 ## Images
 
-TODO 
+Images should be loaded into the project using `assets.loadImage`, store the resulting image somewhere. 
+
+### Display a whole Image 
+
+```js
+const image // I assume you've already loaded an image with the asset loader and are holding it here 
+const position = { x: 0, y: 0 }
+
+gfx.image(image, position) // draw the image at it's full size 
+gfx.image(image, position, { width: 100, height: 100 }) // draw the image at a specific size 
+```
+
+### Display just a part of an Image 
+
+```js
+const image // I assume you've already loaded an image with the asset loader and are holding it here 
+
+const position = { x: 0, y: 0 } // where to put the output image 
+const size = { width: 500, height: 500 } // the size of the output image
+
+const subPosition = { x: 250, y: 250 } // the position to sample the image from
+const subSize = { width: 750, height: 750 } // how much of the image to take 
+
+gfx.subImage(image, position, size, subPosition, subSize)  
+```
 
 ## Sprites
 
