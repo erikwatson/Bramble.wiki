@@ -125,7 +125,34 @@ gfx.square(position, size, {
 
 ## Rectangles
 
-TODO 
+Rectangles take an options object. These options are all set to various defaults, but you can override them selectively by passing in a new options object. 
+
+```js
+// default rectangle options 
+{
+  fill: {
+    colour: '#000000',
+    opacity: 1
+  },
+  line: {
+    width: 1,
+    colour: '#ffffff',
+    opacity: 1
+  }
+}
+```
+
+```js
+const rectangle = { x: 100, y: 100, width: 400, height: 100 }
+
+gfx.rect(rectangle)
+gfx.rect(rectangle, {
+  fill: { alpha: 0 }
+})
+gfx.rect(rectangle, {
+  line: { colour: 'red' }
+})
+```
 
 ## Images
 
