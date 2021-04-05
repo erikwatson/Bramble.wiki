@@ -86,7 +86,42 @@ gfx.circle(position, radius, {
 
 ## Squares
 
-TODO
+Squares take an options object. These options are all set to various defaults, but you can override them selectively by passing in a new options object. 
+
+```js
+// default square options 
+{
+  fill: {
+    colour: '#000000',
+    opacity: 1
+  },
+  line: {
+    width: 1,
+    colour: '#ffffff',
+    opacity: 1
+  }
+}
+```
+
+```js
+const position = { x: 100, y: 100 }
+const size = 150
+
+gfx.square(position, size)
+gfx.square(position, size, { 
+  fill: { 
+    colour: 'red' 
+  } 
+})
+gfx.square(position, size, { 
+  line: { 
+    opacity: 0.5, 
+    colour: 'blue' 
+  }, 
+
+  fill: { opacity: 0.5 } 
+})
+```
 
 ## Rectangles
 
