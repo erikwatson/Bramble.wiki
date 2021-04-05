@@ -8,6 +8,19 @@ game.setRender(gfx => {
 })
 ```
 
+## Index 
+
+* [Clear](#clear)
+* * [Clear the Whole Screen](#clear-the-whole-screen)
+* * [Clear a Section](#clear-a-section-of-the-screen)
+* [Lines](#lines)
+* [Circles](#circles)
+* [Squares](#squares)
+* [Rectangles](#rectangles)
+* [Images](#images)
+* [Sprites](#sprites)
+* [Terrain](#terrain)
+
 ## Clear
 
 ### Clear the whole screen 
@@ -162,6 +175,6 @@ TODO
 
 TODO 
 
-## Terrain / Tiles 
+## Terrain
 
 TODO 
