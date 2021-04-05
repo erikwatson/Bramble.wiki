@@ -11,8 +11,8 @@ game.setRender(gfx => {
 ## Index 
 
 * [Clear](#clear)
-* * [Clear the Whole Screen](#clear-the-whole-screen)
-* * [Clear a Section](#clear-a-section-of-the-screen)
+  * [Clear the Whole Screen](#clear-the-whole-screen)
+  * [Clear a Section](#clear-a-section-of-the-screen)
 * [Lines](#lines)
 * [Circles](#circles)
 * [Squares](#squares)
