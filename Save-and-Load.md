@@ -1,5 +1,7 @@
 Data is simply saved to and loaded from the Web Browsers Local Storage. 
 
+Data is saved as a simple key-value pair. 
+
 ## Save Data
 
 ```js
