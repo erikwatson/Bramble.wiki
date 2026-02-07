@@ -1,6 +1,4 @@
-Bramble provides access to User Input through the created Game instance.
-
-Instead of handling events, you have access function that returns the current state of each input device. You should call this function for each of the input types you care about at the beginning of your update function, store the result and make use of it from there. 
+Bramble provides access to an easy to use input abstraction via an input object that is passed to the update callback. 
 
 **All** Buttons share the same type and have access to the same properties, be they on a Mouse, a Keyboard or a Gamepad.
 
@@ -19,9 +17,8 @@ const { game } = require('@erikwatson/bramble')
 ```js
 let mouse
 
-game.setUpdate(dt => {
-  mouse = game.getMouseState()
-
+game.setUpdate(({ input }) => {
+  const { mouse } = input
   if (mouse.left.justPressed) { ... }
   if (mouse.left.justReleased) { ... }
   if (mouse.position.x <= 100) { ... }
@@ -38,8 +35,8 @@ Each key is given a name which is used to access that keys Button state. You can
 ```js
 let keyboard
 
-game.setUpdate(dt => {
-  keyboard = game.getKeyboardState()
+game.setUpdate(({ input }) => {
+  const { keyboard} = input
   
   if (keyboard.A.pressed) { ... }
   if (keyboard.A.released) { ... }
