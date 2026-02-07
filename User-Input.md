@@ -15,8 +15,6 @@ const { game } = require('@erikwatson/bramble')
 * wheel - Button + { moved, direction }
 
 ```js
-let mouse
-
 game.setUpdate(({ input }) => {
   const { mouse } = input
   if (mouse.left.justPressed) { ... }
@@ -33,10 +31,8 @@ The keyboard has a Button state for each of the keys of a Keyboard. I won't list
 Each key is given a name which is used to access that keys Button state. You can find a list of all the available **names** [here](https://github.com/erikwatson/Bramble/blob/master/src/input/keys.ts). 
 
 ```js
-let keyboard
-
 game.setUpdate(({ input }) => {
-  const { keyboard} = input
+  const { keyboard } = input
   
   if (keyboard.A.pressed) { ... }
   if (keyboard.A.released) { ... }
