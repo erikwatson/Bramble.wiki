@@ -30,8 +30,8 @@ const game = game.create()
 game.setSize(1280, 720)
 game.attachTo(container)
 
-game.setUpdate(({ dt, input, sfx }) => {})
-game.setRender(gfx => {})
+game.setUpdate(({ dt, input, sfx, assets }) => {})
+game.setRender(({ gfx, assets }) => {})
 
 game.start()
 ```
