@@ -1,13 +1,16 @@
 ## Installing Bramble
 
-It's not on there yet, but you will be able to install Bramble via NPM with either of these commands
+Install Bramble via NPM with one of these commands. 
+If you're unsure, use the first one.
+
   * `npm install @erikwatson/bramble`
   * `yarn add @erikwatson/bramble`
+  * `pnpm add @erikwatson/bramble`
 
 
 ## Setting up a new Bramble Project
 
-Your Bramble game will need to be attatched to some element on your page. In this example we make a div with an id of `container`, it'll work just fine.
+Bramble needs to be attached to some element on the page. In this example we have made a div with an id of `container`, but you can call it anything you want as long as you update the querySelector. 
 
 ```html
 <!-- index.html -->
